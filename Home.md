@@ -3,7 +3,6 @@
 
 Below properties of the Infrastructure can be customised by setting Terraform resource arguments with input variables. These are:
 
-- GCP project ID
 - VPC
   - VPC name
   - GCP project ID
